@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>손해 보고 판 주식, 손익계산서엔 왜 손실이 없을까? K-IFRS 기타포괄손익 선택 | FISDOM 회계 공부</title>
+<meta name="description" content="K-IFRS에서 단기매매 목적이 아닌 주식은 살 때 기타포괄손익-공정가치측정을 고를 수 있고, 고르면 팔아도 손익을 당기순이익으로 넘기지 않습니다. 세법상 처리까지 공인회계사가 정리했습니다.">
+<link rel="canonical" href="https://study.fisdom.co.kr/articles/fvoci-equity/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="손해 보고 판 주식, 손익계산서엔 왜 손실이 없을까? K-IFRS 기타포괄손익 선택">
+<meta property="og:description" content="살 때 한 번 고르면, 팔아도 손익계산서엔 나오지 않습니다.">
+<meta property="og:url" content="https://study.fisdom.co.kr/articles/fvoci-equity/">
+<meta property="og:locale" content="ko_KR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "손해 보고 판 주식, 손익계산서엔 왜 손실이 없을까? K-IFRS 기타포괄손익 선택",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "inLanguage": "ko",
+      "mainEntityOfPage": "https://study.fisdom.co.kr/articles/fvoci-equity/",
+      "author": {
+        "@type": "Person",
+        "name": "김예희",
+        "alternateName": "티나",
+        "jobTitle": "공인회계사·재무코치",
+        "url": "https://fisdom.co.kr"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "FISDOM",
+        "url": "https://fisdom.co.kr"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "K-IFRS에서 주식은 기본적으로 어떻게 분류하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "기본은 당기손익-공정가치측정 금융자산입니다. 시세 변동이 바로 당기순이익에 들어갑니다(K-IFRS 1109호 4.1.4)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "모든 주식을 기타포괄손익-공정가치측정으로 고를 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아닙니다. 단기매매 목적이 아닌 주식만, 살 때 한 번 고를 수 있고 취소할 수 없습니다(K-IFRS 1109호 5.7.5)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "기타포괄손익을 고른 주식을 팔면 손익은 어디로 가나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "당기순이익으로 넘어가지 않습니다. 자본 안에서 이익잉여금으로 옮길 수만 있습니다(K-IFRS 1109호 B5.7.1). 세법에서는 판 해에 처분손익을 익금·손금으로 봅니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --blush:#f1e1df; --blush-line:#e0c3be; --cream:#fdf9f8; --paper:#fff;
+  --ink:#2f2422; --ink-soft:#7c6a66; --green:#2f6b51; --green-bg:#eaf3ee; --green-line:#bcd9cb;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);
+  font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  font-size:17px;line-height:1.8;letter-spacing:-.01em}
+a{color:var(--green)}
+.top{background:var(--blush);border-bottom:1px solid var(--blush-line)}
+.top .in{max-width:42rem;margin:0 auto;padding:.7rem 1.25rem;display:flex;gap:1rem;flex-wrap:wrap;font-size:.92rem}
+.top a{color:var(--ink);text-decoration:none}
+.top .brand{font-weight:700;margin-right:auto}
+main{max-width:42rem;margin:0 auto;padding:2rem 1.25rem 4rem}
+.kicker{color:var(--ink-soft);font-size:.9rem;margin:0}
+h1{font-size:1.65rem;line-height:1.4;margin:.3rem 0 1rem}
+h2{font-size:1.2rem;margin:2.4rem 0 .6rem;padding-top:1rem;border-top:1px solid var(--blush-line)}
+.answer{background:var(--green-bg);border:1px solid var(--green-line);border-radius:12px;padding:1rem 1.2rem;margin:1.2rem 0}
+.answer strong{color:var(--green)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;background:var(--paper);font-size:.95rem}
+th,td{border:1px solid var(--blush-line);padding:.55rem .7rem;text-align:left}
+th{background:var(--blush)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.cta{display:block;text-align:center;background:var(--green);color:#fff;text-decoration:none;
+  border-radius:12px;padding:.9rem 1rem;font-weight:700;margin:1.5rem 0}
+.author{margin-top:3rem;padding:1.2rem;background:var(--paper);border:1px solid var(--blush-line);border-radius:12px;font-size:.95rem}
+.author p{margin:.2rem 0}
+footer{text-align:center;color:var(--ink-soft);font-size:.85rem;padding:2rem 1rem}
+</style>
+</head>
+<body>
+<nav class="top"><div class="in">
+  <a class="brand" href="/">FISDOM 회계 공부</a>
+  <a href="/articles/">회계 글</a>
+  <a href="/bungae/#today">오늘의 문제</a>
+  <a href="https://fisdom.co.kr">FISDOM 홈</a>
+</div></nav>
+<main>
+<p class="kicker">11장 · 돈을 빌리고 굴리다 · 2026년 12월 10일</p>
+<h1>손해 보고 판 주식,<br>손익계산서엔 왜 손실이 없을까?</h1>
+<div class="answer">
+  <strong>한 줄 답:</strong> K-IFRS에서 오래 둘 주식은 살 때 한 번 <strong>'기타포괄손익'</strong>을 고를 수 있습니다. 고르면 시세 변동을 자본에 적고, <strong>팔아도 당기순이익으로 넘기지 않습니다.</strong>
+</div>
+<p>K-IFRS를 쓰는 거래처가 주식을 800만 원에 팔았습니다. 1,000만 원에 산 주식이니 200만 원 손해입니다. 그런데 손익계산서 어디에도 처분손실이 없습니다. 장부가 틀린 걸까요?</p>
+<h2>K-IFRS에서 주식의 기본값은 '당기손익'이에요</h2>
+<p>K-IFRS에서 주식은 기본적으로 당기손익-공정가치측정 금융자산입니다. 연말마다 시세로 다시 평가하고, 오르거나 떨어진 금액은 바로 당기순이익에 들어갑니다(1109호 4.1.4).</p>
+<h2>오래 둘 주식만, 살 때 한 번 고를 수 있어요</h2>
+<p>단기매매 목적이 아닌 주식은 살 때 '공정가치 변동을 기타포괄손익으로 표시한다'고 고를 수 있습니다. 주식마다 고르고, 한 번 고르면 취소할 수 없습니다(5.7.5). 몇 달 안에 팔려고 산 주식은 고를 수 없습니다.</p>
+<table>
+  <tr><th></th><th>곧 팔 주식</th><th>오래 둘 주식 (기타포괄손익 선택)</th></tr>
+  <tr><td>분류</td><td>당기손익-공정가치측정</td><td>기타포괄손익-공정가치측정</td></tr>
+  <tr><td>연말 −200만 원</td><td>당기순이익 감소</td><td>자본(기타포괄손익누계액) 감소</td></tr>
+  <tr><td>팔 때</td><td>처분손익이 당기순이익에</td><td>당기순이익으로 넘어가지 않음</td></tr>
+</table>
+<h2>그래서 손해 보고 팔아도 손실이 안 보여요</h2>
+<p>기타포괄손익을 고른 주식은 떨어진 200만 원을 연말에 이미 자본에 적어 두었습니다. 팔 때는 그 금액을 당기순이익으로 넘기지 않고, 자본 안에서 이익잉여금으로 옮길 수만 있습니다(B5.7.1). 거래처의 손익계산서에 손실이 없던 이유입니다. 반대로 주가가 올라 팔아도 이익이 보이지 않습니다.</p>
+<p>오래 둘 생각으로 골랐다가 계획이 바뀌어 1년 만에 팔아도 선택은 그대로입니다. 선택의 조건은 살 때 단기매매 목적이 아니었는지이기 때문입니다.</p>
+<h2>세금은 어떻게 되나요?</h2>
+<p>세금은 회계와 따로 갑니다. 법인세법은 연말 평가손실을 인정하지 않아서(법인세법 제42조) 세법상 장부가액은 1,000만 원 그대로입니다. 800만 원에 팔면 세법상 처분손실 200만 원이 생기고, 판 해에 손금으로 인정됩니다. 손익계산서에는 손실이 없어도 세무조정으로 손금에 넣습니다.</p>
+<h2>오늘의 문제로 확인해 보세요</h2>
+<p>K-IFRS에 따른 설명으로 옳은 보기를 골라 보세요. 보기마다 해설이 있습니다.</p>
+<a class="cta" href="/hwalyong/#q/hwalyong-q-014">K-IFRS 기타포괄손익 문제 풀어 보기 →</a>
+<p><a href="/articles/available-for-sale/">함께 읽기: 같은 주식인데 단기매매증권? 매도가능증권?</a></p>
+<div class="author">
+  <p><strong>글쓴이 김예희(티나)</strong></p>
+  <p>공인회계사·재무코치. 20년 넘게 개인과 법인의 장부와 돈 관리를 함께해 왔습니다. 《난생처음 세금여행》 《난생처음 금융여행》 저자.</p>
+  <p><a href="https://fisdom.co.kr">FISDOM 홈페이지</a></p>
+</div>
+</main>
+<footer>이 글은 K-IFRS와 법인세법의 일반적인 내용을 설명하며, 개별 사안은 전문가와 상담하세요. · © FISDOM</footer>
+</body>
+</html>
