@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>현금흐름표에서 매출채권이 줄면 왜 당기순이익에 더하나요? | FISDOM 회계 공부</title>
+<meta name="description" content="작년 외상값을 올해 받으면 올해 당기순이익에는 없지만 통장에는 들어옵니다. 그래서 매출채권이 줄어든 만큼 더합니다. 어제의 빼기와 짝을 이루는 간접법 규칙을 숫자로 설명합니다.">
+<link rel="canonical" href="https://study.fisdom.co.kr/articles/receivables-decrease/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="현금흐름표에서 매출채권이 줄면 왜 당기순이익에 더하나요?">
+<meta property="og:description" content="작년 외상값은 올해 이익엔 없고 통장엔 들어옵니다.">
+<meta property="og:url" content="https://study.fisdom.co.kr/articles/receivables-decrease/">
+<meta property="og:locale" content="ko_KR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "현금흐름표에서 매출채권이 줄면 왜 당기순이익에 더하나요?",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "inLanguage": "ko",
+      "mainEntityOfPage": "https://study.fisdom.co.kr/articles/receivables-decrease/",
+      "author": {
+        "@type": "Person",
+        "name": "김예희",
+        "alternateName": "티나",
+        "jobTitle": "공인회계사·재무코치",
+        "url": "https://fisdom.co.kr"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "FISDOM",
+        "url": "https://fisdom.co.kr"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "매출채권이 줄면 현금흐름표에서 왜 더하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "작년 외상값을 올해 받으면 매출은 작년에 잡혔으니 올해 당기순이익에는 없지만, 돈은 올해 통장에 들어오기 때문입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "작년 외상값을 받을 때 분개는 어떻게 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "(차) 보통예금 / (대) 매출채권으로 적습니다. 수익이 생기지 않으므로 당기순이익에는 영향이 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "매출채권의 증가와 감소는 왜 반대로 조정하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "같은 돈이 이익과 통장에 들어가는 시점이 다르기 때문입니다. 이익에만 있고 통장에 없으면 빼고, 통장에만 들어오고 이익에 없으면 더합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --blush:#f1e1df; --blush-line:#e0c3be; --cream:#fdf9f8; --paper:#fff;
+  --ink:#2f2422; --ink-soft:#7c6a66; --green:#2f6b51; --green-bg:#eaf3ee; --green-line:#bcd9cb;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);
+  font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  font-size:17px;line-height:1.8;letter-spacing:-.01em}
+a{color:var(--green)}
+.top{background:var(--blush);border-bottom:1px solid var(--blush-line)}
+.top .in{max-width:42rem;margin:0 auto;padding:.7rem 1.25rem;display:flex;gap:1rem;flex-wrap:wrap;font-size:.92rem}
+.top a{color:var(--ink);text-decoration:none}
+.top .brand{font-weight:700;margin-right:auto}
+main{max-width:42rem;margin:0 auto;padding:2rem 1.25rem 4rem}
+.kicker{color:var(--ink-soft);font-size:.9rem;margin:0}
+h1{font-size:1.65rem;line-height:1.4;margin:.3rem 0 1rem}
+h2{font-size:1.2rem;margin:2.4rem 0 .6rem;padding-top:1rem;border-top:1px solid var(--blush-line)}
+.answer{background:var(--green-bg);border:1px solid var(--green-line);border-radius:12px;padding:1rem 1.2rem;margin:1.2rem 0}
+.answer strong{color:var(--green)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;background:var(--paper);font-size:.95rem}
+th,td{border:1px solid var(--blush-line);padding:.55rem .7rem;text-align:left}
+th{background:var(--blush)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.cta{display:block;text-align:center;background:var(--green);color:#fff;text-decoration:none;
+  border-radius:12px;padding:.9rem 1rem;font-weight:700;margin:1.5rem 0}
+.author{margin-top:3rem;padding:1.2rem;background:var(--paper);border:1px solid var(--blush-line);border-radius:12px;font-size:.95rem}
+.author p{margin:.2rem 0}
+footer{text-align:center;color:var(--ink-soft);font-size:.85rem;padding:2rem 1rem}
+</style>
+</head>
+<body>
+<nav class="top"><div class="in">
+  <a class="brand" href="/">FISDOM 회계 공부</a>
+  <a href="/articles/">회계 글</a>
+  <a href="/bungae/#today">오늘의 문제</a>
+  <a href="https://fisdom.co.kr">FISDOM 홈</a>
+</div></nav>
+<main>
+<p class="kicker">17장 · 재무제표를 읽다 · 2026년 12월 15일</p>
+<h1>매출채권이 줄면<br>현금흐름표에서 왜 더하나요?</h1>
+<div class="answer">
+  <strong>한 줄 답:</strong> 작년 외상값을 올해 받으면 <strong>올해 이익에는 없지만 통장에는 들어옵니다.</strong> 그래서 당기순이익에서 출발할 때 매출채권이 줄어든 만큼 더합니다.
+</div>
+<p><a href="/articles/receivables-cash-flow/">어제 글</a>에서는 매출채권이 늘면 당기순이익에서 뺀다고 했습니다. 그런데 다음 해 현금흐름표를 보면 이번에는 "매출채권의 감소 400만"을 더하고 있습니다. 회계가 이랬다저랬다 하는 걸까요?</p>
+<h2>둘째 해 숫자</h2>
+<p>작년 말 외상값 400만 원을 올해 모두 받았습니다. 올해 매출 1,200만 원은 모두 받았고, 비용 800만 원은 모두 통장에서 냈습니다.</p>
+<table>
+  <tr><th>항목</th><th class="num">금액</th></tr>
+  <tr><td>당기순이익 (1,200만 − 800만)</td><td class="num">400만</td></tr>
+  <tr><td>매출채권의 감소 (400만 → 0)</td><td class="num">400만</td></tr>
+  <tr><td><strong>영업활동 현금흐름</strong></td><td class="num"><strong>800만</strong></td></tr>
+</table>
+<p>통장으로 확인하면 받은 돈 1,600만 원(올해 매출 1,200만 + 작년 외상 400만)에서 낸 돈 800만 원을 빼서 800만 원입니다.</p>
+<h2>왜 더해야 맞을까요?</h2>
+<p>작년 외상값을 받을 때는 (차) 보통예금 400만 / (대) 매출채권 400만으로 적습니다. 매출은 작년에 이미 잡혔으니 올해 수익은 생기지 않고, 올해 당기순이익에도 없습니다. 하지만 돈은 올해 통장에 들어왔습니다. 그래서 당기순이익에서 출발해 통장에 들어온 돈을 구하려면 400만 원을 더해야 합니다.</p>
+<h2>같은 400만 원의 두 해</h2>
+<table>
+  <tr><th></th><th>첫해</th><th>둘째 해</th></tr>
+  <tr><td>매출채권</td><td>0 → 400만 (증가)</td><td>400만 → 0 (감소)</td></tr>
+  <tr><td>400만 원은 어디에?</td><td>이익에만 있고 통장엔 없음</td><td>통장에만 들어오고 이익엔 없음</td></tr>
+  <tr><td>간접법 조정</td><td>− 400만</td><td>+ 400만</td></tr>
+</table>
+<p>이랬다저랬다가 아니라, 같은 돈이 이익과 통장에 들어가는 시점이 다른 것을 맞추는 것입니다. 받을 돈이 <strong>늘면 빼고, 줄면 더합니다.</strong></p>
+<h2>오늘의 문제로 확인해 보세요</h2>
+<p>매출채권 감소분을 더하는 이유로 옳은 보기를 골라 보세요. 보기마다 해설이 있습니다.</p>
+<a class="cta" href="/hwalyong/#q/hwalyong-q-017">매출채권이 줄면 왜 더하나요 문제 풀어 보기 →</a>
+<p><a href="/articles/receivables-cash-flow/">함께 읽기: 매출채권이 늘면 현금흐름표에서 왜 빼나요?</a></p>
+<div class="author">
+  <p><strong>글쓴이 김예희(티나)</strong></p>
+  <p>공인회계사·재무코치. 20년 넘게 개인과 법인의 장부와 돈 관리를 함께해 왔습니다. 《난생처음 세금여행》 《난생처음 금융여행》 저자.</p>
+  <p><a href="https://fisdom.co.kr">FISDOM 홈페이지</a></p>
+</div>
+</main>
+<footer>이 글은 일반기업회계기준의 일반적인 내용을 설명하며, 개별 사안은 전문가와 상담하세요. · © FISDOM</footer>
+</body>
+</html>
